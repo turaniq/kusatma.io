@@ -1,0 +1,25 @@
+{
+  "name": "kusatma-io",
+  "version": "1.0.0",
+  "description": "Kuşatma.io — 20 kişilik gerçek zamanlı bölge fetih oyunu",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "game",
+    "io-game",
+    "websocket",
+    "realtime"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "pg": "^8.22.0",
+    "ws": "^8.21.0"
+  }
+}
